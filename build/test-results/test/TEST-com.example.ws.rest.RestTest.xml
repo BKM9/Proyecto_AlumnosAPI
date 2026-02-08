@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ws.rest.RestTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-08T00:41:44.100Z" hostname="DESKTOP-Q1JO9RF" time="0.084">
+  <properties/>
+  <testcase name="grabarAlumno_ok()" classname="com.example.ws.rest.RestTest" time="0.063"/>
+  <testcase name="grabarAlumno_businessException()" classname="com.example.ws.rest.RestTest" time="0.008"/>
+  <testcase name="obteneresAlumno_ok()" classname="com.example.ws.rest.RestTest" time="0.006"/>
+  <testcase name="obtenerAlumnoActivos_ok()" classname="com.example.ws.rest.RestTest" time="0.005"/>
+  <system-out><![CDATA[2026-02-07T19:41:44.157-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Inicio - API Grabar Alumno
+2026-02-07T19:41:44.162-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Fin - API Grabar Alumno
+2026-02-07T19:41:44.162-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Inicio - API Grabar Alumno
+2026-02-07T19:41:44.170-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Error controlado: Error de validacion simulado
+2026-02-07T19:41:44.170-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Fin - API Grabar Alumno
+2026-02-07T19:41:44.175-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Inicio - API Obtener todos los Alumnos
+2026-02-07T19:41:44.178-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Fin - API Obtener todos los Alumnos
+2026-02-07T19:41:44.182-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Inicio - API Obtener Alumnos Activos
+2026-02-07T19:41:44.183-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.ws.rest.Rest                 : Fin - API Obtener Alumnos Activos
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

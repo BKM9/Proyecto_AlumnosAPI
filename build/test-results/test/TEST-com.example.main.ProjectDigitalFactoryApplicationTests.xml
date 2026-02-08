@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.main.ProjectDigitalFactoryApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-08T00:41:39.894Z" hostname="DESKTOP-Q1JO9RF" time="3.418">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.main.ProjectDigitalFactoryApplicationTests" time="0.637"/>
+  <system-out><![CDATA[19:41:40.021 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.main.ProjectDigitalFactoryApplicationTests]: ProjectDigitalFactoryApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:41:40.120 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.main.ProjectDigitalFactoryApplication for test class com.example.main.ProjectDigitalFactoryApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-02-07T19:41:40.497-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] .m.ProjectDigitalFactoryApplicationTests : Starting ProjectDigitalFactoryApplicationTests using Java 17.0.6 with PID 34160 (started by Martin in C:\Users\Martin\Desktop\Proyecto SK\demo)
+2026-02-07T19:41:40.499-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] .m.ProjectDigitalFactoryApplicationTests : No active profile set, falling back to 1 default profile: "default"
+2026-02-07T19:41:40.948-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-02-07T19:41:41.056-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 104 ms. Found 1 R2DBC repository interface.
+2026-02-07T19:41:42.068-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-02-07T19:41:42.666-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] .m.ProjectDigitalFactoryApplicationTests : Started ProjectDigitalFactoryApplicationTests in 2.433 seconds (process running for 3.389)
+2026-02-07T19:41:42.669-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] c.e.m.ProjectDigitalFactoryApplication   : 
+----------------------------------------------------------
+	Application 'ProjectDigitalFactory' 
+	Swagger UI: 	http://localhost:8080/webjars/swagger-ui/index.html
+----------------------------------------------------------
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

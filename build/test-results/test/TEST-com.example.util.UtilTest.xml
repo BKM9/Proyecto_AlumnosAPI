@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.util.UtilTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-02-08T00:41:44.007Z" hostname="DESKTOP-Q1JO9RF" time="0.031">
+  <properties/>
+  <testcase name="isEmpty_String()" classname="com.example.util.UtilTest" time="0.02"/>
+  <testcase name="isEmpty_OtherObject()" classname="com.example.util.UtilTest" time="0.001"/>
+  <testcase name="isEmpty_Map()" classname="com.example.util.UtilTest" time="0.001"/>
+  <testcase name="isEmpty_List()" classname="com.example.util.UtilTest" time="0.001"/>
+  <testcase name="isEmpty_Null()" classname="com.example.util.UtilTest" time="0.0"/>
+  <testcase name="isEmpty_StringBuilder()" classname="com.example.util.UtilTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

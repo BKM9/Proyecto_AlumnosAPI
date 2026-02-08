@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.service.impl.AlumnoServiceImplTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-02-08T00:41:43.686Z" hostname="DESKTOP-Q1JO9RF" time="0.32">
+  <properties/>
+  <testcase name="grabarAlumno_ok()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.242"/>
+  <testcase name="grabarAlumno_validacionErrorEstado()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.016"/>
+  <testcase name="obtenerAllAlumnos_ok()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.017"/>
+  <testcase name="grabarAlumno_validacionErrorAPE()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.007"/>
+  <testcase name="grabarAlumno_dataIntegrity()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.008"/>
+  <testcase name="grabarAlumno_duplicateKey()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.004"/>
+  <testcase name="obtenerAlumnosActivos_ok()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.012"/>
+  <testcase name="grabarAlumno_validacionError()" classname="com.example.service.impl.AlumnoServiceImplTest" time="0.008"/>
+  <system-out><![CDATA[2026-02-07T19:41:43.908-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:43.914-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Validacion existosa de Alumnos
+2026-02-07T19:41:43.917-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] c.e.service.impl.AlumnoServiceImpl       : Se almaceno de alumno Martin Cajo correctamente
+2026-02-07T19:41:43.934-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:43.936-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Estado Invalido
+2026-02-07T19:41:43.955-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] c.e.service.impl.AlumnoServiceImpl       : Todos los Alumnos
+2026-02-07T19:41:43.966-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:43.966-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Campos Vacios o nulos
+2026-02-07T19:41:43.976-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:43.977-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Validacion existosa de Alumnos
+2026-02-07T19:41:43.981-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:43.982-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Validacion existosa de Alumnos
+2026-02-07T19:41:43.990-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] c.e.service.impl.AlumnoServiceImpl       : Todos los Alumnos Activos
+2026-02-07T19:41:44.004-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.005-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Campos Vacios o nulos
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

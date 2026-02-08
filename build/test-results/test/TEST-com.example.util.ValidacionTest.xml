@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.util.ValidacionTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-02-08T00:41:44.040Z" hostname="DESKTOP-Q1JO9RF" time="0.055">
+  <properties/>
+  <testcase name="validarAlumno_estadoInvalido()" classname="com.example.util.ValidacionTest" time="0.015"/>
+  <testcase name="validarAlumno_ok()" classname="com.example.util.ValidacionTest" time="0.002"/>
+  <testcase name="validarAlumno_nombreLargo()" classname="com.example.util.ValidacionTest" time="0.003"/>
+  <testcase name="validarAlumno_camposVacios()" classname="com.example.util.ValidacionTest" time="0.002"/>
+  <testcase name="validarAlumno_estadoLargo()" classname="com.example.util.ValidacionTest" time="0.006"/>
+  <testcase name="validarAlumno_edadNoNumerica()" classname="com.example.util.ValidacionTest" time="0.007"/>
+  <testcase name="validarAlumno_apellidoLargo()" classname="com.example.util.ValidacionTest" time="0.008"/>
+  <system-out><![CDATA[2026-02-07T19:41:44.044-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.045-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Estado Invalido
+2026-02-07T19:41:44.059-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.060-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Validacion existosa de Alumnos
+2026-02-07T19:41:44.061-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.061-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Longitud Maxima del campo nombre 255
+2026-02-07T19:41:44.065-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.065-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Campos Vacios o nulos
+2026-02-07T19:41:44.067-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.067-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Longitud Maxima del campo estado 1
+2026-02-07T19:41:44.078-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.080-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => El campo edad es solo numérico
+2026-02-07T19:41:44.089-05:00  INFO 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Iniciando validacion de Alumnos
+2026-02-07T19:41:44.089-05:00 ERROR 34160 --- [ProjectDigitalFactory] [    Test worker] com.example.util.Validacion              : Error => Longitud Maxima del campo apellido 255
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
